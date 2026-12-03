@@ -94,22 +94,54 @@ MathJax = {
 </script>
 <script>
 (() => {
-  const digits = '۰۱۲۳۴۵۶۷۸۹';
-  const localize = text => text.replace(/[0-9٠-٩]/g, digit => {
-    const zero = digit <= '9' ? '0' : '٠';
-    return digits[digit.charCodeAt(0) - zero.charCodeAt(0)];
-  });
+  const persianDigits = '۰۱۲۳۴۵۶۷۸۹';
+  const englishDigits = '0123456789';
+  const numberPattern = /[0-9٠-٩۰-۹]+/g;
+  const latin = /\p{Script=Latin}/u;
+  const arabicLetter = /(?=\p{Letter})\p{Script=Arabic}/u;
+
+  function formatNumber(number, alphabet) {
+    return Array.from(number, digit => alphabet[digit.charCodeAt(0) & 15]).join('');
+  }
+
+  function explicitAlphabet(element) {
+    const scope = element?.closest('[lang], [dir="ltr"], [dir="rtl"]');
+    if (!scope || scope === document.documentElement) return null;
+    if (scope.lang) return /^en(?:-|$)/i.test(scope.lang) ? englishDigits : persianDigits;
+    return scope.dir === 'ltr' ? englishDigits : persianDigits;
+  }
+
+  function formatProse(node) {
+    const text = node.data;
+    const element = node.parentElement;
+    const explicit = explicitAlphabet(element);
+    const block = element.closest('p, li, dd, td, th, figcaption, blockquote') || element;
+    return text.replace(numberPattern, (number, index) => {
+      if (explicit) return formatNumber(number, explicit);
+      // A reference can span links and emphasis, with its year in a separate text node.
+      const englishBlock = latin.test(block.textContent) && !arabicLetter.test(block.textContent);
+      const before = text.slice(0, index).match(/(\p{Letter})[^\p{Letter}]*$/u);
+      const after = text.slice(index + number.length).match(/^[^\p{Letter}]*(\p{Letter})/u);
+      const neighbors = (before?.[1] || '') + (after?.[1] || '');
+      const english = englishBlock || (latin.test(neighbors) && !arabicLetter.test(neighbors));
+      return formatNumber(number, english ? englishDigits : persianDigits);
+    });
+  }
 
   // Change glyphs after TeX parsing so dimensions, commands and references keep their meaning.
-  function localizeToken(node) {
+  function localizeToken(node, alphabet) {
     if (!node) return;
     if (node.kind === 'text') {
-      node.setText(localize(node.getText()));
+      node.setText(node.getText().replace(numberPattern, number => formatNumber(number, alphabet)));
     } else {
-      for (const child of node.childNodes) localizeToken(child);
+      for (const child of node.childNodes) localizeToken(child, alphabet);
     }
   }
-  const localizeMath = item => localizeToken(item.root);
+  const localizeMath = item => {
+    const start = item.start?.node;
+    const element = start?.nodeType === Node.ELEMENT_NODE ? start : start?.parentElement;
+    localizeToken(item.root, explicitAlphabet(element) || persianDigits);
+  };
   MathJax.options ??= {};
   MathJax.options.renderActions ??= {};
   MathJax.options.renderActions.persianDigits = [
@@ -123,7 +155,7 @@ MathJax = {
     while (walker.nextNode()) {
       const node = walker.currentNode;
       if (node.parentElement.closest('script, style, pre, code, kbd, textarea, .math, mjx-container')) continue;
-      const text = localize(node.data);
+      const text = formatProse(node);
       if (text !== node.data) node.data = text;
     }
   });
