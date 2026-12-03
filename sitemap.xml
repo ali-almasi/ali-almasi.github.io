@@ -1,67 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ali-almasi.github.io/resources.html</loc>
-    <lastmod>2025-06-10T09:20:20.697Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ali-almasi.github.io/assets/teaching_materials/functional_analysis2022/test.html</loc>
-    <lastmod>2025-01-25T10:34:23.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ali-almasi.github.io/misc.html</loc>
-    <lastmod>2025-07-23T12:03:16.643Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ali-almasi.github.io/index.html</loc>
-    <lastmod>2026-06-04T12:42:01.530Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ali-almasi.github.io/misc_posts/smss.html</loc>
-    <lastmod>2025-04-07T00:24:32.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ali-almasi.github.io/misc_posts/women-in-math.html</loc>
-    <lastmod>2025-04-07T01:31:58.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ali-almasi.github.io/misc_posts/derayeh.html</loc>
-    <lastmod>2025-06-12T10:34:52.239Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ali-almasi.github.io/misc_posts/digital-works.html</loc>
-    <lastmod>2025-06-12T10:28:08.480Z</lastmod>
+    <loc>https://ali-almasi.github.io/quotes.html</loc>
+    <lastmod>2026-12-03T13:06:09.000Z</lastmod>
   </url>
   <url>
     <loc>https://ali-almasi.github.io/posts/2024/06/PrimeInfinitude.html</loc>
-    <lastmod>2025-04-05T10:56:52.433Z</lastmod>
+    <lastmod>2026-12-03T12:32:35.000Z</lastmod>
   </url>
   <url>
-    <loc>https://ali-almasi.github.io/posts/2025/06/PnCP_part1.html</loc>
-    <lastmod>2025-09-15T11:15:22.259Z</lastmod>
+    <loc>https://ali-almasi.github.io/fa/blog/posts/women_in_math/index.html</loc>
+    <lastmod>2026-08-11T09:17:42.000Z</lastmod>
   </url>
   <url>
-    <loc>https://ali-almasi.github.io/misc_posts/ta-sharif.html</loc>
-    <lastmod>2025-04-09T20:36:31.000Z</lastmod>
+    <loc>https://ali-almasi.github.io/fa/blog/posts/undergrad_research_in_math/index.html</loc>
+    <lastmod>2026-12-03T13:05:52.000Z</lastmod>
   </url>
   <url>
-    <loc>https://ali-almasi.github.io/misc_posts/my-poems.html</loc>
-    <lastmod>2025-06-12T10:34:32.476Z</lastmod>
+    <loc>https://ali-almasi.github.io/fa/blog/index.html</loc>
+    <lastmod>2026-11-25T23:15:31.000Z</lastmod>
   </url>
   <url>
-    <loc>https://ali-almasi.github.io/blog-nontech.html</loc>
-    <lastmod>2025-10-04T22:51:01.954Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ali-almasi.github.io/publications.html</loc>
-    <lastmod>2025-01-25T08:07:49.000Z</lastmod>
+    <loc>https://ali-almasi.github.io/assets/talks_materials/sohs_pauli_quarto_slides.html</loc>
+    <lastmod>2026-08-13T07:42:57.000Z</lastmod>
   </url>
   <url>
     <loc>https://ali-almasi.github.io/blog-tech.html</loc>
-    <lastmod>2025-10-04T22:52:34.555Z</lastmod>
+    <lastmod>2026-12-03T12:38:06.000Z</lastmod>
   </url>
   <url>
-    <loc>https://ali-almasi.github.io/assets/teaching_materials/linear_algebra2020/test.html</loc>
-    <lastmod>2025-01-25T10:34:23.000Z</lastmod>
+    <loc>https://ali-almasi.github.io/fa/blog/posts/people_and_math/index.html</loc>
+    <lastmod>2026-08-11T09:19:58.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ali-almasi.github.io/fa/blog/posts/sharif_summer_school/index.html</loc>
+    <lastmod>2026-12-03T13:05:54.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ali-almasi.github.io/fa/blog/posts/univalence/index.html</loc>
+    <lastmod>2026-08-11T09:20:01.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ali-almasi.github.io/index.html</loc>
+    <lastmod>2026-12-03T13:16:23.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ali-almasi.github.io/misc_posts/my-poems.html</loc>
+    <lastmod>2026-12-03T13:05:57.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ali-almasi.github.io/news.html</loc>
+    <lastmod>2026-12-03T13:06:06.000Z</lastmod>
   </url>
 </urlset>

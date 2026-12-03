@@ -1,0 +1,136 @@
+---
+title: "Some Digital Artworks"
+# description: |
+#     The ensemble of convex functions on $\mathbb{R}$ has many great properties.
+#     I answer in detail a great question from math.stackexchange: "Is there a 'basis'" over which we can decompose any convex function?
+date: "01/26/2025"
+filters:
+   - lightbox
+lightbox: 
+  match: auto
+draft: true
+format:
+    html:
+        theme:
+            - flatly
+            - style.scss
+            - style_cv.scss
+categories:
+  - digital-art
+  - painting
+---
+::: {.callout-warning collapse="false"}
+# Note
+The images are intentionally low-resolution.
+:::
+
+## Photo, Effect, Paint
+
+
+::: {layout-ncol=3}
+<!-- ![My Dear Friend, 2023](/artworks/my_dear_friend.png) -->
+
+<!-- ![The secret chord is being played by the Lord herself!, 2023](/artworks/secret-chord.jpg){group="my-gallery"} -->
+
+![Ah, lean upon it lightly!, 2023](/artworks/lean_upon_it_lightly.jpg){group="pep"}
+
+![Void, 2023](/artworks/void.jpeg){group="pep"}
+
+![Armita, 2023](/artworks/armita.jpeg){group="pep"}
+
+![Mirror, 2023](/artworks/mirror.jpeg){group="pep"}
+
+<!-- ![Untitled, 2023](/artworks/untitled.jpeg) -->
+
+![Traces of yesterday, 2024](/artworks/traces_of_yesterday.jpeg){group="pep"}
+
+![Blossom, 2025](/artworks/blossom.jpeg){group="pep"}
+
+![Mademoiselle and Her Lovers, 2023](/artworks/mademoiselle.jpeg){group="pep"}
+:::
+
+## P-series
+
+::: {layout-ncol=2}
+<!-- ![No. 1, 2023](/artworks/P-series/No1-min.jpg)
+
+![No. 2, 2023](/artworks/P-series/No2-min.PNG)
+
+![No. 3, 2023](/artworks/P-series/No3-min.PNG)
+
+![No. 4, 2023](/artworks/P-series/No4-min.jpg)
+
+![No. 5, 2023](/artworks/P-series/No5-min.jpg) -->
+
+![No. 6, 2023](/artworks/P-series/No6-min.png){group="P-series-gallery"}
+
+![No. 7, 2023](/artworks/P-series/No7-min.JPG){group="P-series-gallery"}
+
+<!-- ![No. 8, 2023](/artworks/P-series/No8-min.jpg)
+
+![No. 9, 2023](/artworks/P-series/No9-min.jpg)
+
+![No. 10, 2023](/artworks/P-series/No10-min.jpg)
+
+![No. 11, 2023](/artworks/P-series/No11-min.jpg)
+
+![No. 12, 2023](/artworks/P-series/No12-min.PNG)
+
+![No. 13, 2023](/artworks/P-series/No13-min.PNG) -->
+
+![No. 14, 2023](/artworks/P-series/No14-min.jpg){group="P-series-gallery"}
+
+<!-- ![No. 15, 2023](/artworks/P-series/No15-min.PNG)
+
+![No. 16, 2023](/artworks/P-series/No16-min.jpg)
+
+![No. 17, 2023](/artworks/P-series/No17-min.PNG)
+
+![No. 18, 2023](/artworks/P-series/No18-min.jpg) -->
+
+![No. 19, 2023](/artworks/P-series/No19-min.jpg){group="P-series-gallery"}
+
+![No. 20, 2023](/artworks/P-series/No20-min.jpg){group="P-series-gallery"}
+
+<!-- ![No. 21, 2023](/artworks/P-series/No21-min.jpg)
+
+![No. 22, 2023](/artworks/P-series/No22-min.PNG) -->
+
+![No. 23, 2023](/artworks/P-series/No23-min.jpg){group="P-series-gallery"}
+
+![No. 24, 2024](/artworks/P-series/No24-min.jpg){group="P-series-gallery"}
+
+<!-- ![No. 25, 2024](/artworks/P-series/No25-min.jpg) -->
+
+![No. 26, 2024](/artworks/P-series/No26-min.jpg){group="P-series-gallery"}
+
+![No. 27, 2025](/artworks/P-series/No27-min.jpeg){group="P-series-gallery"}
+
+<!-- ![No. 28, 2024](/artworks/P-series/No28-min.jpeg) -->
+:::
+
+<!-- ## Touch
+
+::: {layout-ncol=3}
+![I couldn't feel, so I tried to touch, no. 1, 2023](/artworks/touch1.png)
+
+![I couldn't feel, so I tried to touch, no. 2, 2023](/artworks/touch2.png)
+
+![I couldn't feel, so I tried to touch, no. 3, 2023](/artworks/touch3.png)
+::: -->
+
+## Miscellaneous
+
+::: {layout-ncol=2}
+![Confined, 2023](/artworks/confined.png){group="miscellaneous-gallery"}
+
+![Tress, 2023](/artworks/tress.png){group="miscellaneous-gallery"}
+
+![Self-portrait, 2023](/artworks/self-portrait.png){group="miscellaneous-gallery"}
+
+![Untitled, 2023](/artworks/untitled2.png){group="miscellaneous-gallery"}
+
+![Untitled, 2023](/artworks/untitled3.png){group="miscellaneous-gallery"}
+:::
+
+

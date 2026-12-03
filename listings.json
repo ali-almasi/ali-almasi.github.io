@@ -1,31 +1,31 @@
 [
   {
-    "listing": "/misc.html",
+    "listing": "/fa/blog/index.html",
     "items": [
-      "/misc_posts/digital-works.html",
-      "/misc_posts/women-in-math.html",
-      "/misc_posts/derayeh.html",
+      "/fa/blog/posts/univalence/index.html",
+      "/fa/blog/posts/women_in_math/index.html",
       "/misc_posts/my-poems.html",
-      "/misc_posts/ta-sharif.html",
-      "/misc_posts/smss.html"
-    ]
-  },
-  {
-    "listing": "/blog-nontech.html",
-    "items": [
-      "/misc_posts/digital-works.html",
-      "/misc_posts/women-in-math.html",
-      "/misc_posts/derayeh.html",
-      "/misc_posts/my-poems.html",
-      "/misc_posts/ta-sharif.html",
-      "/misc_posts/smss.html"
+      "/fa/blog/posts/undergrad_research_in_math/index.html",
+      "/fa/blog/posts/people_and_math/index.html",
+      "/fa/blog/posts/sharif_summer_school/index.html"
     ]
   },
   {
     "listing": "/blog-tech.html",
     "items": [
-      "/posts/2025/06/PnCP_part1.html",
       "/posts/2024/06/PrimeInfinitude.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/posts/2024/06/PrimeInfinitude.html",
+      "/fa/blog/posts/univalence/index.html",
+      "/fa/blog/posts/women_in_math/index.html",
+      "/misc_posts/my-poems.html",
+      "/fa/blog/posts/undergrad_research_in_math/index.html",
+      "/fa/blog/posts/people_and_math/index.html",
+      "/fa/blog/posts/sharif_summer_school/index.html"
     ]
   }
 ]

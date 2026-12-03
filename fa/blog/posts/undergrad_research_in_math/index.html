@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.43">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="علی الماسی">
+<meta name="description" content="یادداشتی در باب پژوهش ریاضی در دوره‌ی کارشناسی">
+
+<title>عقرب‌کِشی در برهوت «منتشر کن یا بمیر» – Ali ALMASI</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../../">
+<link href="../../../../favicon-96x96.png" rel="icon" type="image/png">
+<script src="../../../../site_libs/quarto-html/quarto.js"></script>
+<script src="../../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../../site_libs/quarto-html/quarto-syntax-highlighting-7fd0fe4245b865325b8ce8dccb604d59.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../../site_libs/bootstrap/bootstrap-972b1ee3788e4218c34bbbbadf33c9a9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script>
+MathJax = {
+  tex: {
+    tags: 'ams',
+    macros: {
+      eqdef: "\\mathrel{\\stackrel{\\mathrm{def}}{=}}",
+      bx: "\\mathbf{x}",
+      by: "\\mathbf{y}",
+      bK: "\\mathbf{K}",
+      cM: "\\mathcal{M}",
+      balpha: "\\boldsymbol{\\alpha}",
+      bbeta: "\\boldsymbol{\\beta}",
+      bgamma: "\\boldsymbol{\\gamma}",
+      bv: "\\mathbf{v}",
+    }
+  },
+  output: {
+    // Use the lighter Computer Modern family with its proper math metrics.
+    font: 'mathjax-newcm',
+    scale: 1,
+    matchFontHeight: false
+  }
+};
+</script>
+<script>
+(() => {
+  const digits = '۰۱۲۳۴۵۶۷۸۹';
+  const localize = text => text.replace(/[0-9٠-٩]/g, digit => {
+    const zero = digit <= '9' ? '0' : '٠';
+    return digits[digit.charCodeAt(0) - zero.charCodeAt(0)];
+  });
+
+  // Change glyphs after TeX parsing so dimensions, commands and references keep their meaning.
+  function localizeToken(node) {
+    if (!node) return;
+    if (node.kind === 'text') {
+      node.setText(localize(node.getText()));
+    } else {
+      for (const child of node.childNodes) localizeToken(child);
+    }
+  }
+  const localizeMath = item => localizeToken(item.root);
+  MathJax.options ??= {};
+  MathJax.options.renderActions ??= {};
+  MathJax.options.renderActions.persianDigits = [
+    145,
+    document => { for (const item of document.math) localizeMath(item); },
+    localizeMath
+  ];
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) {
+      const node = walker.currentNode;
+      if (node.parentElement.closest('script, style, pre, code, kbd, textarea, .math, mjx-container')) continue;
+      const text = localize(node.data);
+      if (text !== node.data) node.data = text;
+    }
+  });
+})();
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap');
+</style>
+
+
+<link rel="stylesheet" href="../../../../assets/editorial.css">
+</head>
+
+<body class="nav-fixed persian-post">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../../../assets/monogram.svg" alt="Ali Almasi — home" class="navbar-logo">
+    </a>
+  </div>
+        <div class="quarto-navbar-tools tools-end">
+</div>
+          <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">عقرب‌کِشی در برهوت «منتشر کن یا بمیر»</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">حرف مفت</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    یادداشتی در باب پژوهش ریاضی در دوره‌ی کارشناسی
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">نویسنده</div>
+    <div class="quarto-title-meta-contents">
+             <p>علی الماسی </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">تاریخ انتشار</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">۳ شهریور ۱۴۰۲</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="article-note">
+<p>این یادداشت را در آخرین روزهای کارشناسی‌ام (۱۴۰۱) برای ویژه‌نامه‌ی نشریه‌ی درایه در موضوع «پژوهش در دوره‌ی کارشناسی» نوشتم. این‌جا منتشرش می‌کنم چون بامزه (و خجالت‌آور) است که چه‌ خیال‌پختن‌ها بود در سر قطره‌ی محال‌اندیشی که ما باشیم. در توضیح عنوان باید گفت که آدم از سر خماری ممکن است به <a href="https://youtu.be/JacpLurNsug?si=zDRneIzcUP_xg0lt">دودکردن عقرب</a> هم بیفتد.</p>
+</div>
+<div class="page-columns page-full"><blockquote class="blockquote">
+<p>«در تعطیلات کریسمس ۱۹۲۶ فقط دِن<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> را ملاقات کردم و زیگل<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> را هم که وقتی داشتم از فرانکفورت می‌رفتم، به فرانکفورت برمی‌گشت، چند دقیقه‌ای دیدم. زیگل همان موقع اسطوره‌ای شده بود. شنیده بودم کشویی پر از دست‌نویس مقالاتی دارد که محرمانه نگه می‌دارد. در این مورد، دِن نظریه‌ای را که آن موقع در فرانکفورت مطرح بود به من گفت: ریاضیات در خطر غرق‌شدن در جریان بی‌پایان مقالات منتشرشده بود. اما سرچشمه‌ی این سیل، فقط تعداد محدودی ایده‌های اصیل بود که از هر کدام فقط تا نقطه‌ی معینی می‌شد بهره‌برداری کرد. اگر تولیدکنندگان این ایده‌ها آن‌ها را منتشر نکنند، این جریان‌ها خشک می‌شوند؛ بعد می‌توان از اول شروع کرد. به این هدف، دِن و همکارانش از انتشار مقالاتشان خودداری می‌کردند. ولی نوشتن، و هم‌چنین هدیه‌دادن دست‌نویس‌ها به دوستان در موقعیت‌های خاص مثل سال نو یا روز تولد منعی نداشت.</p>
+<p>این نظریه را احتمالاً بیش از هر چیز، برای این ابداع کرده بودند که مطمئن باشند زیگل، در شرایطی که گرایش منعکس در شعار آمریکایی «منتشر کن یا بمیر» جامعه‌ی دانشگاهی آلمان را فرا گرفته و کسانی مانند زیگل را منزجر کرده بود، تولید آثار ریاضی را کنار نمی‌گذارند». <a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+</blockquote><div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;مکــس ویلهلــم دن، ریاضــی ‌دان برجســته ‌ی آلمانــی اســت کــه دانش ‌جــوی هیلبرت بود و اولین کسی بود که یکی از ۲۳ مسئله‌ی مشهور هیلبرت را حل کرد. شهرت او بیشتر به خاطر کارهایی است که در هندسه، توپولوژی و نظریه‌ی هندسی گروه‌ها انجام داده است (از <a href="https://en.wikipedia.org/wiki/Max_Dehn">ویکی‌پدیا</a>).</p></div><div id="fn2"><p><sup>2</sup>&nbsp;ریاضی‌دان شهیر آلمانی که بیشتر به خاطر کارهایش در نظریه‌ی تحلیلی اعداد شهرت دارد. آندره وی، زیگل را بزرگ‌ترین ریاضی‌دان نیمه‌ی اول قرن بیستم می‌داند (از <a href="https://en.wikipedia.org/wiki/Carl_Ludwig_Siegel">ویکی‌پدیا</a>).</p></div><div id="fn3"><p><sup>3</sup>&nbsp;وی، آ. (۱۹۹۲) <em>شاگردی یک ریاضی‌دان</em>. ترجمه‌ی مهران اخباری‌فر (۱۳۹۳). تهران، نشر نی.</p></div></div></div>
+<p>نوشته‌ی بالا بخشی است از کتاب «شاگردی یک ریاضی‌دان»، اثر آندره وی<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>. این خاطره را در دهه‌های آغازین قرن بیستم زیسته است، و با وجود حدود یک قرن زمانی که از آن می‌گذرد، آن روحیه‌ای که وی در آن روزگار در زیگل و دِن دیده بود، هنوز امری مناقشه‌برانگیز در فرهنگ آکادمیک ریاضی است. پژوهش ریاضی، انتشار و ارزیابی کیفی آن، مسئله‌ای در قلب فضای آکادمیک ریاضی است که جمع کثیری از ریاضی‌ورزان، از پژوهشگران و ریاضی‌دانان نام‌دار گرفته تا اعضای هیئت علمی دانشگاه‌ها و حتی دانشجویان جوان دوره‌ی کارشناسی وجهی از اهمیت آن را در حیات علمی خود احساس می‌کنند.</p>
+<div class="no-row-height column-margin column-container"><div id="fn4"><p><sup>4</sup>&nbsp;آندره وی ریاضی‌دانی فرانسوی و از تأثیرگذارترین چهره‌های ریاضیات قرن بیستم است. او یکی از بنیان‌گذاران گروه بورباکی است و به همین واسطه نقش قابل توجهی بر ریاضیات و ریاضی‌دانان پس از خود گذاشته است. گستره‌ی فعالیت‌های ریاضی او بسیار وسیع و شامل حوزه‌های جبر، نظریه‌ی اعداد، هندسه‌ی جبری، هندسه‌ی دیفرانسیل و آنالیز سراسری، توپولوژی، گروه‌ها و جبرهای لی، آنالیز ریاضی و تاریخ ریاضیات بوده است (از <a href="https://en.wikipedia.org/wiki/Andr%C3%A9_Weil">ویکی‌پدیا</a> و<br>
+جلوداری ممقانی, محمد. (۱۳۹۹). <em>نقدی بر کتاب «شاگردی یک ریاضیدان»</em>. فرهنگ و اندیشه ریاضی, ۳۹(۶۶), ۱۶۹-۱۷۹.).</p></div></div><p>با این حال اهمیت پژوهش تنها به جایگاهی که در سلوک علمی شخصیِ ریاضی‌ورزان دارد خلاصه نمی‌شود. امروزه بسیاری از وجوه این اهمیت، خاستگاهی خارج از قلمروی علم دارند. دانشگاه‌ها بر مبنای تولیدات علمی‌شان با هم رقابت می‌کنند تا بتوانند منابع مالی و حمایت‌های دولتی بیشتری را به دست آورند. متعاقباً اعضای هیئت‌علمی و دانشجویان دکترا از سوی دانشگاه ملزم می‌شوند که دستاوردهای پژوهشی‌شان را در سطح استاندارد مشخصی—چه از نظر کمی و چه کیفی—نگه دارند؛ و حتی دانشجویان کم‌سن‌وسال‌تر هم برای آن‌که بتوانند در چنین فضایی جایگاهی برای خود پیدا کنند—مثلاً توصیه‌نامه‌ای بگیرند یا در دانشگاه خوبی پذیرفته شوند—به انحاء مختلف به سمت فعالیت‌های پژوهشی سوق پیدا می‌کنند. گرچه تا این‌جا مسئله چندان بغرنج به نظر نمی‌رسد، با مداقه‌ی مختصری در اوضاع و احوال فضای آکادمیک ریاضیات ایران، شرایط اعضای هیئت‌علمی دانشکده، جو غالب فضای دانشجویی نسبت به مقوله‌ی پژوهش و فعالیت‌های پژوهشی انجام‌شده یا در حال انجام استادان و دانشجویان می‌توان دید که ممکن است در شرایطی، آن انگیزه‌هایی که خودمان ایجادشان کرده و به آن دامن زده‌ایم، به نتایجی بینجامد در تضاد با آن جنس پژوهش اصیلی که باید چون روحی به کالبد تحصیلات عالی ریاضی و فضای علمی دانشکده حیات ببخشد.</p>
+<p>بگذارید به مقوله‌ی پژوهش در دوره‌ی کارشناسی گریزی بزنیم. در سال‌های اخیر توجه به این امر بسیار بیشتر شده است؛ هم از طرف دانشجویان که از نخستین ماه‌های تحصیلشان به دنبال یافتن فرصتی برای «کارکردن با اساتید» هستند، و هم از سوی مسئولین دانشکده، خاصه معاونت پژوهشی، که به صور مختلف فعالیت‌هایی در راستای ترویج «پژوهش» در بین دانشجویان کارشناسی انجام داده‌اند. به عنوان مثال‌هایی از این فعالیت‌ها می‌توان به تشکیل «کمیته‌ی پژوهشی دانشجویی دانشکده‌ی علوم ریاضی»، اختصاص‌دادن بخشی از برنامه‌های هفته‌ی پژوهش به ارائه‌ی ماحصل پژوهش‌های دانشجویی در دوره‌ی کارشناسی و در نظر گرفتن جایزه‌ی پژوهشی برای مقالات دانشجویی اشاره کرد. از سویی دیگر برخی از اساتید سابقه‌ی پژوهش با خودشان را تبدیل به شرطی لازم برای نوشتن توصیه‌نامه کرده‌اند ـ و بالطبع دانشجوی کارشناسی که در خیال اپلای است، به برآورده‌کردن این شرط سوق داده می‌شود. رونق این بازار تا جایی است که این روزها اگر با جمع‌های دانشجویان سال دوم کارشناسی نیز نشست‌وبرخاست داشته باشید، خواهید دید که دل‌مشغولی اصلی بسیاری‌شان فکر کردن به مسئله‌ای است که در گروه پژوهشی‌شان به آن‌ها محول شده، و جلسه‌ای که باید با استاد مشاورشان داشته باشند، و نوشتن مقاله و انتشار آن و قس‌علیهذا.</p>
+<p>در نگاه اول، چند خط بالا بسیار امیدبخش است. مگر نه این‌که سال‌هاست به انحاء مختلف می‌خواهیم شور و نشاط علمی را به فضای دانشکده برگردانیم؟ چه شور و نشاطی اصیل‌تر از لذت حل مسئله و پیش‌برد دانش؟ با این‌حال کمی که عمیق‌تر فکر کنیم، تردیدهایی در ما نسبت به بینش اولیه‌مان شکل خواهد گرفت. مثلاً این‌که آیا اساساً انجام فعالیت تحقیقاتی در همه‌ی شاخه‌های ریاضی و علوم‌کامپیوتر در دوران کارشناسی امکان‌پذیر است؟ پاسخ به این سؤال، به پارامترهای متعددی وابسته است؛ و شاید از همه مهم‌تر این‌که فعالیت پژوهشی را چگونه تعریف می‌کنیم. این تعریف هم خود وابسته به عوامل متعددی است که از میان آن‌ها می‌خواهم به فرهنگ حاکم بر حوزه‌ای که می‌خواهیم فعالیت پژوهشی را در آن تعریف کنیم، اشاره کنم. برای روشن‌شدن مقصود، به این بخش از «پژوهش ریاضی در ایران و دغدغه‌ی ارتقای کیفیت» توجه کنید:</p>
+<div class="page-columns page-full"><blockquote class="blockquote">
+<p>«چنان که اشاره شد، ۷۰ مجله‌ی ریاضی دسته‌ی A (که آن‌ها را انتشاردهنده‌ی مقالات با کیفیت خوب ارزیابی کردیم)، ظرف دوره‌ی ۵ ساله‌ی ۲۰۰۸ تا ۲۰۱۲ میلادی، در مجموع ۲۲۰۱۵ مقاله به چاپ رسانده‌اند… در جدول شکل ۲۰ شش مجله‌ی نسبتاً سرشناس رشته‌ی فیزیک را آورده‌ایم به همراه ضریب تأثیر و تعداد مقالاتی که هر یک از آن‌ها در بازه‌ی زمانی ۲۰۰۷ تا ۲۰۱۱ منتشر کرده‌اند. این شش مجله در این بازه‌ی زمانی ۵ ساله در مجموع ۴۵۰۹۳ مقاله، یعنی بیش از ۲ برابر ۷۰ مجله‌ی دسته A، منتشر کرده‌اند… تعداد نسبتاً کم مقالات افراد برجسته‌ی رشته ریاضی نسبت به برجستگان سایر رشته‌ها، شاید نشانه‌ای است از اهمیت و تأثیر به‌سزایی که یک مقاله‌ی خاص ریاضی در جریان رشد این رشته می‌تواند داشته باشد؛ البته در مقایسه‌ای نسبی با شاخه‌های دیگر علوم پایه… در هر صورت و حتی در حالتی که تمام گمانه‌زنی‌های گفته‌شده کاشف واقعیت نباشند، حداقل نتیجه‌گیری‌ای که می‌توان از تفاوت‌های این‌چنینی گرفت، آن است که فرهنگ ارزیابی در رشته‌های مختلف علوم پایه (و علوم به طور عام) تفاوت‌هایی جدی با هم دارد. لذا تعمیم قاعده‌ای از یک رشته به رشته‌های دیگر و سیاست‌گذاری در یک رشته بر اساس مشاهداتی در رشته‌ای دیگر، ممکن است تبعاتی بسیار ناگوار و سرطانی بر نحوه‌ی توسعه‌ی علوم بر جای گذارد <a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>.»</p>
+</blockquote><div class="no-row-height column-margin column-container"><div id="fn5"><p><sup>5</sup>&nbsp;ابوالفتح بیگی، س.؛ افتخاری، ا. و نصیری، م. (۱۳۹۳) <a href="https://salmanbeigi.github.io/files/mathevaluation.pdf"><em>پژوهش ریاضی در ایران و دغدغه‌ی ارتقای کیفیت</em></a>.</p></div></div></div>
+<p>مقایسه‌ی بالا احتمالاً اگر میان برخی حوزه‌های ریاضیات و برخی حوزه‌های علوم‌کامپیوتر انجام شود نیز، به نتیجه‌ای مشابه خواهد انجامید.</p>
+<p>افزون بر این باید توجه کرد که نتایج تفاوت‌های فرهنگ پژوهش حاکم بر دو حوزه تنها به تفاوت در تعداد مقالاتِ تأثیرگذار آن منحصر نیست. مثلاً به این توجه کنید که در برخی حوزه‌های ریاضیات و علوم‌کامپیوتر، مثلاً نظریه‌ی گراف، مسائل حل‌نشده‌ای را می‌توان صرفاً با تکیه بر دانش دبیرستانی حل کرد ـ و چه بسا چنین دستاوردهایی می‌توانند منجر به انتشار مقاله‌ای شوند ـ در حالی که در بعضی حوزه‌ها ـ مثلاً هندسه‌ی جبری یا نظریه‌ی معادلات دیفرانسیل پاره‌ای ـ گاهی ریاضی‌ورز باید چندین سال در موضوعات مختلف مطالعه کند تا بتواند مقدمات یک مسئله در لبه‌ی دانش این حوزه‌ها را بفهمد. مثال دیگری از این تفاوت‌ها این است که اصولاً در بسیاری از حوزه‌های ریاضیات، سنتاً استانداردهای بالایی برای قرارگرفتن نام یک فرد در زمره‌ی نویسندگان یک مقاله وجود دارد، تا جایی که حتی رایج نیست که استاد راهنمای دکتری یک دانشجو در مقاله‌ای که آن دانشجو بر اساس پایان‌نامه‌اش منتشر می‌کند، نام خود را به عنوان نویسنده بیاورد. این در حالی است که در بعضی زمینه‌ها، ملاک‌های دیگری برای ذکر نام فردی در زمره‌ی نویسندگان مدنظر قرار داده می‌شود. اگر به این تفاوت‌های فرهنگی بی‌توجه باشیم، ممکن است فریب بخوریم؛ و باید توجه کنیم که ملاک‌های کمی ـ مثلاً این‌که فرد در زمره‌ی نویسندگان چند مقاله بوده است یا مقالات وی چه تعداد ارجاعات دارند ـ می‌توانند بسیاری از ابعاد یک شخصیت علمی را نادیده بگیرند.</p>
+<p>با این توصیفات، اگر دانشکده می‌خواهد روحیه‌ی پژوهش را ترویج دهد، باید به این تفاوت‌های فرهنگی توجه کند. در نظر بگیرید که در برنامه‌ی ارائه‌ی دستاوردهای پژوهشی دانشجویان کارشناسی که سال گذشته در هفته‌ی پژوهش برگزار شد، از مجموعه‌ی سیزده ارائه‌ی انجام‌شده، ۶ ارائه به مباحثی حول نظریه‌ی گراف و باقی ارائه‌ها به موضوعاتی در علوم‌کامپیوتر مرتبط بود. آیا برای یک جوان نوورود سؤالاتی از این قبیل ایجاد نمی‌شود که چرا جای موضوعاتی اساسی در ریاضیات مانند هندسه و توپولوژی، آنالیز ریاضی، جبر و نظریه‌ی اعداد، منطق و غیره در بین این ارائه‌ها خالی است؟ آیا افرادی که علاقه‌مند به این حوزه‌ها هستند، به دلیل فقدان توانمندیِ کافی است که دستاورد پژوهشی ندارند؟ آیا دانشکده فعالیت‌های علمی دانشجویان را، تنها وقتی منجر به انتشار مقاله یا نتیجه‌ای نو شود، ارزشمند و شایسته‌ی تقدیر می‌بیند؟ دور از ذهن نیست که با رویه‌ی فعلی، دانشجویانی که علاقه‌مند به حوزه‌هایی از ریاضیات یا علوم‌کامپیوتر هستند که مشمول در گستره‌ی زمینه‌هایی که فعالیت‌های تشویقی دانشکده نسبت به آن‌ها توجه دارد نیست، احساس ناکارآمدی کنند، و این به انفصالی در بدنه‌ی دانشجویی فعلی و ایجاد دوقطبی‌هایی مانند محض ـ کاربردی، علوم‌کامپیوتر ـ ریاضی، ریاضیات خوب ـ ریاضیات بی‌ارزش و امثالهم بینجامد.</p>
+<p>به عنوان سخن پایانی باید بگویم که تصمیم دانشکده برای اتخاذ سیاست‌های تشویقی ـ ترویجی نسبت به مقوله‌ی پژوهش دوران کارشناسی شایسته‌ی تقدیر است؛ چه این‌که چنین سیاست‌هایی در سال‌های اخیر توسط بسیاری دیگر از دانشگاه‌های برجسته در سطح جهانی نیز دنبال می‌شوند. با این حال، برای برطرف‌کردن نواقص آن و پیش‌گیری از این‌که این هدف مثبت دستمایه‌ی انگیزه‌های غیرعلمی شود و تبعاتی نامطلوب بر بخشی از دانشجویان داشته باشد، اولاً باید در پی‌گیری چنین سیاست‌هایی به نمونه‌های موفق از این نوع که در دانشگاه‌ها و مؤسسات دیگر به اجرا درآمده و در مورد آن مطالعاتی صورت گرفته شده است، توجه شود <a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a>؛ ثانیاً باید این انگیزه و کنش از طرف مسئولین امر وجود داشته باشد که روند چنین اقداماتی پیوسته مورد بازبینی و اصلاح در جهت ارتقای کیفی قرار گیرد. به علاوه، خود دانشجویان نیز می‌توانند با تلاش در راستای به دست آوردن بینشی جامع‌تر نسبت به مقوله‌ی پژوهش، از دامن‌زدن به برخی تبعات بالقوه و نامطلوب سیاست‌های فعلی اجتناب کنند <a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a>.</p>
+
+
+<div class="no-row-height column-margin column-container"><div id="fn6"><p><sup>6</sup>&nbsp;مثلا رجوع کنید به ستاری, ستار. (۱۳۹۹). <em>راهنمای ریاضیدانان در هدایت موفقیت آمیزِ دانشجویان کارشناسی در امر پژوهش</em>. فرهنگ و اندیشه ریاضی, ۳۹(۶۶), ۷۷-۹۵ و<br>
+Rubinstein, Y. A. &amp; Peterson, M. A. (2015) <em>Directions For Mathematics Research Experience For Undergraduates</em>. World Scientific.</p></div><div id="fn7"><p><sup>7</sup>&nbsp;به زعم نگارنده‌ی این متن، منابع زیر در تحصیل چنین بینشی کمک‌کننده خواهند بود:<br>
+مدقالچی, علیرضا. (۱۳۸۴). پژوهش در ریاضیات: بررسی دیدگاههای مایکل عطیه. فرهنگ و اندیشه ریاضی, ۲۴(شماره ۳۴), ۴۹-۶۳.<br>
+غلامزاده محمودی, سید محمد. (۱۳۸۹). شما و تحقیق. فرهنگ و اندیشه ریاضی, ۲۹(شماره ۴۴), ۸۱-۹۰.<br>
+تکلوبیغش, رامین. (۱۳۸۵). تحقیق و نوشتن مقاله. فرهنگ و اندیشه ریاضی, ۲۵(شماره ۳۶), ۵۷-۶۰.<br>
+Gowers, W.T. The Two Cultures of Mathematics.</p></div></div><div class="post-archive" dir="rtl">
+<a href="../../../../fa/blog/index.html" class="post-archive-link">بازگشت به یادداشت‌های فارسی</a>
+</div>
+
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> بازگشت به بالا</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("https:\/\/ali-almasi\.github\.io\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Ali Almasi</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
