@@ -1,0 +1,54 @@
+html[lang="fa"] body.persian-post main.content figure figcaption {
+  direction: rtl;
+  text-align: start;
+}
+
+html[lang="fa"] body.persian-post main.content .column-margin [id^="fn"] > p {
+  direction: ltr;
+  text-align: start;
+  unicode-bidi: isolate;
+}
+
+/* Quarto adds page-wide grid tracks to rows that carry margin notes. */
+.art-pair:not(.page-columns), .engraving-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.art-pair, .engraving-pair {
+  direction: ltr;
+  align-items: start;
+  margin-block: 1.75rem;
+}
+
+.art-pair > p, .art-pair > .quarto-figure {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.art-pair.page-columns > p, .art-pair.page-columns > .quarto-figure {
+  grid-column: body-content-start / body-content-end;
+}
+
+.art-pair > p { width: 58%; }
+.art-pair > .quarto-figure { width: 38%; margin: 0; }
+.image-left > p, .image-right > .quarto-figure { justify-self: end; }
+.image-right > p, .image-left > .quarto-figure { justify-self: start; }
+
+.engraving-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  direction: rtl;
+}
+.engraving-pair > .quarto-figure { margin: 0; }
+:is(.art-pair, .engraving-pair) img { width: 100%; cursor: zoom-in; }
+
+@media (max-width: 650px) {
+  .art-pair > p { width: 100%; }
+  .art-pair > .quarto-figure {
+    width: min(100%, 20rem);
+    grid-row: 2;
+    justify-self: center;
+  }
+  .engraving-pair { gap: .7rem; }
+}

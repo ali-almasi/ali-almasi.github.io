@@ -79,41 +79,13 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-website','listing-execute','listing-format','listing-language','listing-lang','listing-body-classes','listing-filters','listing-image','listing-title','listing-date','listing-author','listing-categories','listing-reference-location','listing-citation-location','listing-bibliography','listing-csl','listing-path','listing-outputHref','listing-date-modified','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-execute","listing-format","listing-language","listing-lang","listing-body-classes","listing-filters","listing-image","listing-title","listing-date","listing-author","listing-categories","listing-reference-location","listing-citation-location","listing-bibliography","listing-csl","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: [],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-latest-english'] = new List('listing-latest-english', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-latest-persian .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-project','listing-website','listing-execute','listing-format','listing-language','listing-lang','listing-body-classes','listing-filters','listing-title','listing-description','listing-date','listing-date-format','listing-dir','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-image','listing-reference-location',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
-      
-      searchColumns: ["listing-project","listing-website","listing-execute","listing-format","listing-language","listing-lang","listing-body-classes","listing-filters","listing-title","listing-description","listing-date","listing-date-format","listing-dir","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image","listing-reference-location"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-latest-persian'] = new List('listing-latest-persian', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -240,6 +212,9 @@ window.Quarto = {
     </p>
     <p>My current research focuses on convex and polynomial optimization, and their applications in quantum information theory and quantum Hamiltonian complexity. 
     </p>
+    <p>
+    <a href="blog-tech.html">English Blog</a><br>
+    <a id="persian-writing-title" href="fa/blog/index.html" lang="fa" dir="rtl">یادداشت‌های فارسی</a> (Notes in Persian)</p>
   </div>
 <section id="news" class="level2 home-section news-panel">
 <h2 data-anchor-id="news">News</h2>
@@ -254,100 +229,10 @@ window.Quarto = {
 <li><strong>February 26</strong> I participated in the <a href="https://indico.global/event/13897/">Quantum Correlations and Measurements workshop</a> in Les Diablerets, Switzerland.</li>
 </ul>
 </div>
-<p><a href="./news.html" class="news-archive-link">All news</a></p>
+<p><a href="./news.html" class="news-archive-link">Older news</a></p>
 </section>
 </div>
 </div>
-<dialog class="photo-viewer" aria-label="Enlarged painting">
-  <button class="photo-viewer-close" type="button" aria-label="Close enlarged painting" autofocus="">×</button>
-  <img src="assets/img/news-photo.jpg" alt="Painting with a blue branching tree, a golden center, and dark figures below" width="862" height="1200">
-</dialog>
-<script>
-(() => {
-  const viewer = document.querySelector('.photo-viewer');
-  const opener = document.querySelector('.news-photo-open');
-  opener.addEventListener('click', () => {
-    viewer.showModal();
-    document.documentElement.classList.add('photo-viewer-active');
-  });
-  viewer.querySelector('.photo-viewer-close').addEventListener('click', () => viewer.close());
-  viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
-  viewer.addEventListener('close', () => {
-    document.documentElement.classList.remove('photo-viewer-active');
-    opener.focus();
-  });
-})();
-</script>
-<section id="writing-title" class="level2 home-section home-latest">
-<h2 data-anchor-id="writing-title"><a href="./blog-tech.html">Some of my writing</a></h2>
-<div id="listing-latest-english" class="quarto-listing quarto-listing-container-custom">
-<div class="writing-grid">
-
-<a class="writing-card" href="./posts/2024/06/PrimeInfinitude.html">
-<div class="card-art"><img src="./assets/img/primes.svg" alt="" loading="lazy"></div>
-<div class="writing-body">
-<h3>Two CS-Inspired Proofs for the Infinitude of Primes</h3>
-
-<div class="writing-description">Prime numbers are among the most fascinating objects in mathematics, and their study has led to advancements in several areas of math. One of the oldest known facts about primes…<em></em><span class="citation" data-cites="meštrović2023euclidstheoreminfinitudeprimes"></span></div>
-
-<span class="card-label">June 11, 2024</span>
-
-</div>
-</a>
-
-</div>
-<div class="listing-no-matching d-none">
-No matching items
-</div>
-</div>
-</section>
-<section id="persian-writing-title" class="level2 home-section home-latest persian-writing" lang="fa" dir="rtl">
-<h2 data-anchor-id="persian-writing-title"><a href="./fa/blog/index.html">یادداشت‌های فارسی</a></h2>
-<div id="listing-latest-persian" class="quarto-listing quarto-listing-container-custom">
-<div class="writing-grid">
-
-<a class="writing-card" href="./fa/blog/posts/univalence/index.html">
-<div class="card-art"><img src="./assets/img/misc/hott.png" alt="" loading="lazy"></div>
-<div class="writing-body">
-<h3>در جست‌و‌جوی مبانی جدیدی برای ریاضیات</h3>
-
-<div class="writing-description">ترجمه‌ای از یک سخنرانی ولادیمیر ویودسکی درباره‌ی خاستگاه‌ها و انگیزه‌های مبانی تک‌ارزی</div>
-
-<time class="card-label" datetime="2024-06-27">۷ تیر ۱۴۰۳</time>
-
-</div>
-</a>
-
-<a class="writing-card" href="./fa/blog/posts/women_in_math/index.html">
-<div class="card-art"><img src="./fa/blog/posts/women_in_math/card.jpg" alt="" loading="lazy"></div>
-<div class="writing-body">
-<h3>زنان در ریاضیات ایران</h3>
-
-<div class="writing-description">سرمقاله‌ای در مجله‌ی ریاضی شریف</div>
-
-<time class="card-label" datetime="2024-04-24">۵ اردیبهشت ۱۴۰۳</time>
-
-</div>
-</a>
-
-<a class="writing-card" href="./misc_posts/my-poems.html">
-<div class="card-art"><img src="./assets/img/writing-placeholder.svg" alt="" loading="lazy"></div>
-<div class="writing-body">
-<h3>صریر کلک شکسته</h3>
-
-<div class="writing-description">چند بیت به تکلف و تقلا</div>
-
-<time class="card-label" datetime="2024-02-13">۲۴ بهمن ۱۴۰۲</time>
-
-</div>
-</a>
-
-</div>
-<div class="listing-no-matching d-none">
-No matching items
-</div>
-</div>
-</section>
 <blockquote class="closing-quote blockquote">
   <a class="quote-archive-link" style="display:block;font-size:12px;text-align:left;margin:0 0 12px" href="quotes.html">See previous quotes</a>
   <span class="quote-mark" aria-hidden="true">“</span>
@@ -359,7 +244,14 @@ No matching items
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<div class="quarto-listing quarto-listing-container-custom" id="listing-latest-english">
+<div class="writing-grid">
+
+</div>
+<div class="listing-no-matching d-none">
+No matching items
+</div>
+</div><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {

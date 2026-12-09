@@ -1,0 +1,19 @@
+---
+title: "Gjovik"
+description: "A small observation from an evening walk."
+date: 2026-08-01
+
+categories:
+  - observations
+
+location:
+  name: "Pont des Arts, Paris"
+  latitude: 60.795
+  longitude: 10.692
+---
+
+I noticed that the river changes the character of the surrounding
+streets. Near the bridge, the city seems quieter despite the crowds.
+
+You can write the rest of the observation here and include photographs,
+links, quotations, or anything else supported by Quarto.
